@@ -334,4 +334,21 @@ footer .sosials a{
     justify-content: center;
   }
 }
+@media (max-width: 768px) {
+  .misi ol, .visi-misi ol {
+    text-align: left !important;
+    padding-left: 30px !important;
+    margin-left: 0 !important;
+    list-style-position: outside !important;
+  }
 
+  .misi li, .visi-misi li {
+    text-align: left !important;
+    padding-left: 5px;
+  }
+
+  nav {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
