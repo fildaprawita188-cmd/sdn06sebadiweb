@@ -326,3 +326,23 @@ footer .sosials a{
   display: list-item !important;
 
 }
+.Visi-Misi{
+  text-align: left !important;
+}
+
+.Visi-Misi p,
+.Visi-Misi h3,
+.Visi-Misi li{
+  text-align: left !important;
+  line-height: 1.6 !important;
+}
+
+.Visi-Misi ol{
+  padding-left: 22px !important;
+  margin-top: 8px !important;
+}
+
+.Visi-Misi li{
+  margin-bottom: 8px !important;
+  padding-left: 4px !important;
+}
